@@ -7,9 +7,7 @@ Installs the dtctl Dynatrace CLI
 
 ```json
 "features": {
-    "ghcr.io/devcontainers/feature-starter/dtctl:1": {
-        "version": "latest"
-    }
+    "ghcr.io/agardnerIT/devcontainer-feature-dtctl/dtctl:1": {}
 }
 ```
 
@@ -23,4 +21,4 @@ Installs the dtctl Dynatrace CLI
 
 ---
 
-_Note: This file was manually added and follows the generated README format used in this repository._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/agardnerIT/devcontainer-feature-dtctl/blob/main/src/dtctl/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
