@@ -1,0 +1,17 @@
+{
+    "name": "dtctl",
+    "id": "dtctl",
+    "version": "1.0.0",
+    "description": "Installs the dtctl Dynatrace CLI",
+    "documentationURL": "https://github.com/dynatrace-oss/dtctl",
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Version of dtctl to install (for example: latest, 0.24.0, or v0.24.0)."
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
+}

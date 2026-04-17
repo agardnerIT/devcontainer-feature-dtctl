@@ -1,0 +1,10 @@
+{
+    "v0_24_0": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "dtctl": {
+                "version": "0.24.0"
+            }
+        }
+    }
+}

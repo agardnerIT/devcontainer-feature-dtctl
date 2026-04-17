@@ -1,0 +1,10 @@
+{
+    "dtctl_only": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "dtctl": {
+                "version": "latest"
+            }
+        }
+    }
+}
